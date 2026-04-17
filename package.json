@@ -1,0 +1,14 @@
+{
+  "name": "gemini-image-editor-api",
+  "version": "1.0.0",
+  "description": "Gemini API-based image editor — no browser, no visible watermark",
+  "main": "gemini-api.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "sharp": "^0.34.5"
+  }
+}
